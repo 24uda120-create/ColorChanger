@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html>
   <head>
     <title>color changer</title>
@@ -7,10 +7,10 @@
          text-align:center;
          margin-top:150px;
          font-family:Arial;
-         transition:0.5s;
+         transition:1s;
        }
        h1{
-         color:darkblue;
+         color:rgb(0, 0, 139);
        }
        button{
          padding:10px 20px;
@@ -28,7 +28,7 @@
       <button onclick="changecolor();">Change Color</button>
       <script>
         function changecolor() {
-          let colors=["red","blue","orange","green"];
+          let colors=["pink","blue","orange","green",];
           console.log(colors);
           let random=Math.floor(Math.random()*colors.length) 
           document.body.style.backgroundColor=colors[random]
